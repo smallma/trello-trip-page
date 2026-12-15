@@ -1,0 +1,67 @@
+{
+  "id": "glass-harbor",
+  "lang": "en",
+  "title": "Glass Harbor",
+  "timeNote": "A fictional weekend · All times local",
+  "days": [
+    {
+      "date": "2032-05-15",
+      "city": "The old pier",
+      "summary": "Catch the last ferry back at 16:40.",
+      "items": [
+        {
+          "time": "09:20",
+          "title": "Ferry to Lantern Island",
+          "points": [
+            "Board at Pier 3.",
+            "The crossing takes 25 minutes."
+          ]
+        },
+        {
+          "time": "10:00",
+          "title": "Walk to the lighthouse",
+          "points": [
+            "Take the waterfront path past the bakery."
+          ],
+          "guide": {
+            "tip": "Look for blue glass in the steps.",
+            "title": "Why do the steps sparkle?",
+            "story": "In this fictional harbor, glassmakers pressed scraps into the wet stonework so the lighthouse keeper could find the path at dusk.",
+            "source": {
+              "label": "Sample story",
+              "url": "https://example.org/story"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ferry timetable (sample)",
+          "url": "https://example.org/ferry"
+        }
+      ]
+    },
+    {
+      "date": "2032-05-16",
+      "city": "Market morning",
+      "summary": "Pack a picnic for the train.",
+      "items": [
+        {
+          "time": "08:30",
+          "title": "Breakfast at the market",
+          "points": [
+            "Try the lemon rolls at the east gate."
+          ]
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "checks": [
+    {
+      "id": "boat",
+      "when": "The night before",
+      "text": "Check wind and ferry notices."
+    }
+  ]
+}

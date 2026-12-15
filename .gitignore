@@ -1,0 +1,14 @@
+# Keep trip materials and deployment state outside the public skill.
+private/
+public/
+dist/
+.vercel/
+.env*
+*.json
+!examples/*.json
+*.html
+!assets/mobile.html
+*.pdf
+.DS_Store
+__pycache__/
+*.pyc
